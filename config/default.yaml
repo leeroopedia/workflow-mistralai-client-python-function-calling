@@ -1,0 +1,15 @@
+# Mistral Function Calling Configuration
+
+# Mistral client settings
+client:
+  # Model to use for function calling (must support tool use)
+  model: "mistral-small-latest"
+  # Sampling temperature (0 = deterministic, recommended for tool calling)
+  temperature: 0
+  # Tool choice strategy: "auto", "any", or "none"
+  tool_choice: "auto"
+
+# Logging settings
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"
